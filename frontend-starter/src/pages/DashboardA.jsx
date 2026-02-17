@@ -125,6 +125,12 @@ export default function DashboardA() {
           buttonText="View Technician"
           onClick={() => navigate("/admin/technicians")}
         />
+        <ActionCard
+          title="View Issues"
+          description="Requests"
+          buttonText="View Issues"
+          onClick={() => navigate("/admin/requests")}
+        />
 
         {tasks.map((task) => (
           <div key={task.id}>

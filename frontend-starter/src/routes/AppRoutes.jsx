@@ -22,6 +22,8 @@ import TechnicianLayout from "../layouts/TechnicianLayout";
 import TechnicianTask from "../components/technician/TechnicianTask"
 import TenantLayout from "../layouts/TenantLayout"
 import DashboardTenant from "../pages/DashboardTenant"
+import TenantRequests from "../pages/TenantRequests";
+import AdminRequests from "../pages/AdminRequests";
 
 const AppRoutes = () => (
   <Routes>
@@ -77,6 +79,8 @@ const AppRoutes = () => (
         <Route path="users" element={<AdminUsers />} />
         <Route path="technicians" element={<TechnicianDashboard />} />
         <Route path="register" element={<RegisterTechnician/>} />
+        <Route path="requests" element={<AdminRequests />} />
+
     </Route>
 
     <Route
@@ -102,6 +106,8 @@ const AppRoutes = () => (
     >
          <Route path="" element={<DashboardTenant />} />
          <Route path="tasks" element={<TechnicianTask />} />
+         <Route path="requests" element={<TenantRequests />} />
+
     </Route>
 
 

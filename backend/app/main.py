@@ -4,6 +4,7 @@ from  app.api.auth.auth_routes import router as auth_router
 from app.api.tasks.task_routes import router as task_router
 from app.api.projects.project_routes import router as project_router
 from app.api.admin.admin_routes import router as admin_router
+from app.api.tenant_request.tenant_request_routes import router as tenant_request_router
 
 
 from app.db.database import Base, engine
@@ -53,3 +54,4 @@ app.include_router(task_router,prefix="/api",tags=["Tasks"])
 app.include_router(project_router,prefix="/api/projects",tags=["Projects"])
 
 app.include_router(admin_router, prefix="/api/admin", tags=["Admin"])
+app.include_router(tenant_request_router,prefix="/api",tags=["Tenant Requests"])

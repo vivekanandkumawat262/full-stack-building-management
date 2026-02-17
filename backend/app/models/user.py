@@ -20,4 +20,5 @@ class User(Base):
 
     # ✅ tasks CREATED BY this user
     created_tasks = relationship( "Task", foreign_keys="Task.created_by_id", back_populates="created_by"  )
+    created_requests = relationship( "TenantRequest", back_populates="created_by")
  

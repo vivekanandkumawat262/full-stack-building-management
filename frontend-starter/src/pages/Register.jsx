@@ -20,7 +20,8 @@ const Register = () => {
       await registerasUser({ name, email, password });
       navigate("/login");
     } catch (err) {
-      setError(err.message || "Registration failed");
+      // setError(err.message || "Registration failed");
+      setError("Registration failed");
     } finally {
       setLoading(false);
     }

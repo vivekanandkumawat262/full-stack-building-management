@@ -14,11 +14,11 @@ export default function UserSidebar() {
       <h2 className="text-lg font-bold text-gray-800 mb-6">👤 Tenant Panel</h2>
 
       <nav className="space-y-2">
-        <NavLink to="/user" end className={linkClass}>
-          Dashboard
+        <NavLink to="/tenant" end className={linkClass}>
+          Tenant Dashboard
         </NavLink>
-        <NavLink to="/technician/tasks" className={linkClass}>
-          My Tasks
+        <NavLink to="/tenant/requests" className={linkClass}>
+          Created Requests
         </NavLink>
         <NavLink to="/user/completed" className={linkClass}>
           Completed
